@@ -1,6 +1,8 @@
 # yhlooo
 
-🔨 5 年软件行业从业人员，喜欢没事写点代码 | 5-year software industry practitioner, likes writing code for fun.
+🔨 6 年软件行业从业人员，喜欢没事写点代码 | 6-year software industry practitioner, likes writing code for fun.
+🤔 不思进取，坚持古法编程 | Unprogressive. Sticking to old-school, manual coding.
+
 
 👍 擅长 | Expertise ：
 
