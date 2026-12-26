@@ -8,6 +8,7 @@
 
 👍 擅长 | Expertise ：
 
+- [Tetris](https://yhlooo.github.io/go-tetris/)
 - [Kubernetes](https://kubernetes.io/)
 - [Go (Golang)](https://go.dev/)
 - AI Agent Engineering
